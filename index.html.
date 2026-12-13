@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сурик Татосян (Surik Tatosyan) — Караганда | Студент, спортсмен (ММА), активист</title>
+  <meta name="description" content="Сурик Татосян (Surik Tatosyan) — студент из Караганды (Казахстан), активист колледжа, спортсмен (ММА). Интересы: предпринимательство, автомобили, дорожно-строительная спецтехника и веб-проекты." />
+  <meta name="keywords" content="Сурик Татосян, Surik Tatosyan, Караганда, Казахстан, ММА, активист колледжа, спецтехника Караганда" />
+  <meta name="author" content="Сурик Татосян (Surik Tatosyan)" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Сурик Татосян (Surik Tatosyan)" />
+  <meta property="og:description" content="Студент из Караганды, активист колледжа, спортсмен (ММА). Предпринимательство, авто, спецтехника и цифровые проекты." />
+  <meta property="profile:first_name" content="Сурик" />
+  <meta property="profile:last_name" content="Татосян" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Сурик Татосян",
+    "alternateName": ["Surik Tatosyan", "Татосян Сурик"],
+    "description": "Студент из Караганды (Казахстан), активист колледжа, спортсмен (ММА). Интересуется предпринимательством, автомобильной тематикой, дорожно-строительной спецтехникой и разработкой цифровых проектов.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Караганда",
+      "addressCountry": "KZ"
+    },
+    "knowsAbout": [
+      "Смешанные единоборства (ММА)",
+      "Предпринимательство",
+      "Автомобили",
+      "Дорожно-строительная спецтехника",
+      "Экономика предприятия и бухгалтерский учёт",
+      "Веб-разработка"
+    ]
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #1f6feb26;
+      color: #58a6ff;
+      border: 1px solid #1f6feb66;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .subtitle {
+      color: #8b949e;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .bio {
+      font-size: 16px;
+      margin-bottom: 24px;
+      color: #c9d1d9;
+    }
+    h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: #f0f6fc;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .card strong {
+      display: block;
+      color: #58a6ff;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+    .card span {
+      font-size: 14px;
+      color: #8b949e;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #8b949e;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Караганда, Казахстан</div>
+    <h1>Сурик Татосян</h1>
+    <div class="subtitle">Surik Tatosyan</div>
+
+    <p class="bio">
+      Студент из Караганды (Казахстан), активист колледжа и спортсмен (ММА).
+      Интересуюсь предпринимательством, автомобильной тематикой, дорожно-строительной спецтехникой и разработкой цифровых проектов.
+    </p>
+
+    <h2>Основные направления</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Учёба и общественная жизнь</strong>
+        <span>Студент колледжа в Караганде, активист, изучение бухгалтерского учёта и экономики предприятия.</span>
+      </div>
+      <div class="card">
+        <strong>Спорт и ММА</strong>
+        <span>Тренировки по смешанным единоборствам (ММА), силовая подготовка и дисциплина.</span>
+      </div>
+      <div class="card">
+        <strong>Спецтехника и бизнес</strong>
+        <span>Дорожно-строительная техника (катки, погрузчики), расчёт материалов и локальные бизнес-проекты.</span>
+      </div>
+      <div class="card">
+        <strong>Авто и цифровые проекты</strong>
+        <span>Интерес к автомобилям, создание веб-тренажёров и творческих проектов.</span>
+      </div>
+    </div>
+
+    <footer>© 2026 Сурик Татосян (Surik Tatosyan) • Караганда</footer>
+  </main>
+</body>
+</html>
